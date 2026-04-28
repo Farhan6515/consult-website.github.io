@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jagdamba Foundation – Premier Academic Consultancy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ─── HEADER ─── -->
+<header>
+  <div class="header-inner">
+    <a href="#" class="logo">
+      <div class="logo-mark">JF</div>
+      <span class="logo-text"><span>Jagdamba</span>Foundation</span>
+    </a>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#resources">Resources</a>
+      <a href="#testimonials">Success Stories</a>
+    </nav>
+
+    <a href="#contact" class="btn btn-primary header-cta js-book-consultation">Book Appointment →</a>
+
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#about" onclick="toggleMenu()">About</a>
+    <a href="#services" onclick="toggleMenu()">Services</a>
+    <a href="#resources" onclick="toggleMenu()">Resources</a>
+    <a href="#testimonials" onclick="toggleMenu()">Success Stories</a>
+    <a href="#contact" class="btn btn-primary js-book-consultation" onclick="toggleMenu()">Book Appointment →</a>
+  </div>
+</header>
+
+<!-- ─── HERO ─── -->
+<section style="padding:0">
+  <div class="hero" id="about">
+    <div class="hero-content fade-in">
+      <div class="hero-badge">Trusted Since 2020</div>
+      <h1 class="hero-title">
+        Find Your<br>
+        <span class="accent">Perfect Path</span><br>
+        to the India's<br>Best Universities
+      </h1>
+      <p class="hero-desc">Expert-guided admissions consulting for Boarding Schools, Undergraduate, MBA, and Postgraduate programmes at the India's most prestigious institutions.</p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn btn-primary js-book-consultation">Book a Free Consultation →</a>
+        <a href="#services" class="btn btn-outline">Explore Services</a>
+      </div>
+      <div class="hero-trust">
+        <div class="hero-avatars">
+          <span>AK</span><span>SR</span><span>PM</span><span>NJ</span>
+        </div>
+        <div class="hero-trust-text">
+          <strong>400+ Students Admitted</strong>
+          to Top 10 Universities
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual fade-in">
+      <div class="hero-floating-stat stat-1">
+        <div class="stat-num">98%</div>
+        <div class="stat-lbl">Success Rate</div>
+      </div>
+      <div class="hero-card-main">
+        <div class="hero-card-header">
+          <h3>Recent Admissions – Class of 2025</h3>
+          <p>Verified acceptances from our students this cycle</p>
+        </div>
+        <div class="hero-card-body">
+          <ul class="admit-list">
+            <li class="admit-item">
+              <span class="admit-dot green"></span>
+              <span><strong>Priya S.</strong> – Guru Kashi University, MBA</span>
+            </li>
+            <li class="admit-item">
+              <span class="admit-dot blue"></span>
+              <span><strong>Ankit Kumar</strong> – MMDU , Btech</span>
+            </li>
+            <li class="admit-item">
+              <span class="admit-dot amber"></span>
+              <span><strong>Priyanshu k.</strong> – LPU ,MBA</span>
+            </li>
+            <li class="admit-item">
+              <span class="admit-dot green"></span>
+              <span><strong>Aman T.</strong> – Galgotiya, Computer Science</span>
+            </li>
+            <li class="admit-item">
+              <span class="admit-dot blue"></span>
+              <span><strong>Shivam k.</strong> – Utranchal u, Law</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="hero-floating-stat stat-2">
+        <div class="stat-num">5+</div>
+        <div class="stat-lbl">Years of<br>Excellence</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── STATS BAR ─── -->
+<div class="stats-bar">
+  <div class="stats-bar-inner">
+    <div class="stat-item fade-in">
+      <div class="num">5+</div>
+      <div class="label">Years of Experience</div>
+    </div>
+    <div class="stat-item fade-in">
+      <div class="num">$7.5Cr+</div>
+      <div class="label">Scholarships Secured</div>
+    </div>
+    <div class="stat-item fade-in">
+      <div class="num">2,400+</div>
+      <div class="label">Students Admitted</div>
+    </div>
+    <div class="stat-item fade-in">
+      <div class="num">120+</div>
+      <div class="label">Partner Universities</div>
+    </div>
+  </div>
+</div>
+
+<!-- ─── SERVICES ─── -->
+<section class="services" id="services">
+  <div class="section-inner">
+    <div class="services-header fade-in">
+      <div>
+        <span class="section-eyebrow">What We Offer</span>
+        <h2 class="section-title">Admissions Consulting<br>for Every Stage</h2>
+        <p class="section-sub">From boarding school to doctoral programmes — we craft applications that stand out at the India's most selective institutions.</p>
+      </div>
+      <a href="#contact" class="btn btn-outline">View All Services</a>
+    </div>
+
+    <div class="services-grid">
+     
+      <div class="service-card fade-in">
+        <div class="service-icon">🎓</div>
+        <h3>Undergraduate</h3>
+        <p>Comprehensive support for Ivy League, Oxbridge, and top-ranked undergraduate admissions Indiawide.</p>
+        <button class="card-link college-list-trigger" type="button" data-service="undergraduate">Learn more →</button>
+      </div>
+      <div class="service-card fade-in">
+        <div class="service-icon">💼</div>
+        <h3>MBA</h3>
+        <p>Strategic MBA applications for Harvard, Wharton, INSEAD, LBS and all top business schools globally.</p>
+        <button class="card-link college-list-trigger" type="button" data-service="mba">Learn more →</button>
+      </div>
+      <div class="service-card fade-in">
+        <div class="service-icon">📚</div>
+        <h3>Postgraduate</h3>
+        <p>Tailored consulting for Masters and PhD programmes across sciences, humanities, and professional fields.</p>
+        <button class="card-link college-list-trigger" type="button" data-service="postgraduate">Learn more →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── TRUST BAR ─── -->
+<section class="trust-bar" id="resources" style="padding: 3.5rem 0">
+  <div class="trust-bar-inner" style="padding: 0 1.5rem">
+    <div class="trust-header fade-in">
+      <span class="section-eyebrow">Our Students Get Admitted To</span>
+      <h2 class="section-title">The India's Most Prestigious<br>Institutions</h2>
+    </div>
+  </div>
+  <div class="scroll-wrapper">
+    <div class="scroll-track">
+      <div class="uni-logo"><span class="uni-dot"></span>Amity University</div>
+             <div class="uni-logo"><span class="uni-dot"></span>Lovely Professional University</div>
+             <div class="uni-logo"><span class="uni-dot"></span>SRM Institute of Science and Technology</div>
+             <div class="uni-logo"><span class="uni-dot"></span>Vellore Institute of Technology</div>
+             <div class="uni-logo"><span class="uni-dot"></span>Manipal Academy of Higher Education</div>
+             <div class="uni-logo"><span class="uni-dot"></span>Shiv Nadar University</div>
+             <div class="uni-logo"><span class="uni-dot"></span>Ashoka University</div>
+             <div class="uni-logo"><span class="uni-dot"></span>OP Jindal Global University</div>
+             <div class="uni-logo"><span class="uni-dot"></span>Chandigarh University</div>
+             <div class="uni-logo"><span class="uni-dot"></span>UPES Dehradun</div>
+             <div class="uni-logo"><span class="uni-dot"></span>Kalinga Institute of Industrial Technology</div>
+             <div class="uni-logo"><span class="uni-dot"></span>Symbiosis International University</div>
+      <!-- Duplicated for seamless loop -->
+      <div class="uni-logo"><span class="uni-dot"></span>Amity University</div>
+             <div class="uni-logo"><span class="uni-dot"></span>Lovely Professional University</div>
+             <div class="uni-logo"><span class="uni-dot"></span>SRM Institute of Science and Technology</div>
+             <div class="uni-logo"><span class="uni-dot"></span>Vellore Institute of Technology</div>
+             <div class="uni-logo"><span class="uni-dot"></span>Manipal Academy of Higher Education</div>
+             <div class="uni-logo"><span class="uni-dot"></span>Shiv Nadar University</div>
+             <div class="uni-logo"><span class="uni-dot"></span>Ashoka University</div>
+             <div class="uni-logo"><span class="uni-dot"></span>OP Jindal Global University</div>
+             <div class="uni-logo"><span class="uni-dot"></span>Chandigarh University</div>
+             <div class="uni-logo"><span class="uni-dot"></span>UPES Dehradun</div>
+             <div class="uni-logo"><span class="uni-dot"></span>Kalinga Institute of Industrial Technology</div>
+             <div class="uni-logo"><span class="uni-dot"></span>Symbiosis International University</div>
+    </div>
+  </div>
+  
+  
+</section>
+
+<!-- ─── TESTIMONIALS ─── -->
+<section class="testimonials" id="testimonials">
+  <div class="section-inner">
+    <div class="testimonials-header fade-in">
+      <span class="section-eyebrow">Success Stories</span>
+      <h2 class="section-title">Students & Families<br>Who Trusted Us</h2>
+      <p class="section-sub">Real stories from students who secured admission to their dream programmes with Jagdamba Foundation's guidance.</p>
+    </div>
+
+    <div class="slider-wrapper fade-in">
+      <div class="slides" id="slides">
+        <div class="slide">
+          <div class="testimonial-card">
+            <div class="quote-mark">"</div>
+            <p class="testimonial-text">Jagdamba Foundation team completely transformed my Guru Kashi  application. Their essay guidance was exceptional — they helped me find the authentic voice that made my application stand out from thousands of others. I couldn't have done it without them.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">PS</div>
+              <div class="author-info">
+                <strong>Priya Sharma</strong>
+                <span>MBA, Delhi</span>
+              </div>
+              <div class="admit-badge">✓ Guru Kashi University </div>
+            </div>
+          </div>
+        </div>
+        <div class="slide">
+          <div class="testimonial-card">
+            <div class="quote-mark">"</div>
+            <p class="testimonial-text">From GMAT prep strategy to final application submission, Jagdamba Foundation was with me every step. Their consultants have real insider knowledge of what top schools are looking for. Worth every rupee invested.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">AM</div>
+              <div class="author-info">
+                <strong>Arjun Mehta</strong>
+                <span>Finance , Mumbai</span>
+              </div>
+              <div class="admit-badge">✓ Ashoka University</div>
+            </div>
+          </div>
+        </div>
+        <div class="slide">
+          <div class="testimonial-card">
+            <div class="quote-mark">"</div>
+            <p class="testimonial-text">As parents, we were worried about the entire boarding school process. Jagdamba Foundation guided us through every decision — school selection, interviews, financial aid applications. Our daughter is growing now.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">RK</div>
+              <div class="author-info">
+                <strong>Rajesh & Kavita Joshi</strong>
+                <span>Parents, Bangalore</span>
+              </div>
+              <div class="admit-badge">✓ UPES Dehradun</div>
+            </div>
+          </div>
+        </div>
+        <div class="slide">
+          <div class="testimonial-card">
+            <div class="quote-mark">"</div>
+            <p class="testimonial-text">I was a non-traditional candidate for Manipal Academy of Higher Education with an arts background. Jagdamba Foundation helped me craft a narrative that highlighted my unique perspective. Their strategic approach to positioning made all the difference.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">NP</div>
+              <div class="author-info">
+                <strong>Nisha Patel</strong>
+                <span>Creative Director, Ahmedabad</span>
+              </div>
+              <div class="admit-badge">✓ Manipal Academy of Higher Education</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="slider-controls">
+      <button class="slider-btn" onclick="changeSlide(-1)">←</button>
+      <div class="dots" id="dots"></div>
+      <button class="slider-btn" onclick="changeSlide(1)">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CTA ─── -->
+<section class="cta-section" id="contact">
+  <div class="cta-inner">
+    <h2>Ready to Write Your Success Story?</h2>
+    <p>Book a free 30-minute consultation with our expert advisors. We'll assess your profile and outline a clear path to your dream university.</p>
+    <div class="cta-buttons">
+      <a href="#contact" class="btn btn-white btn-primary js-book-consultation">Book Free Consultation →</a>
+      <a href="tel:+918252104766" class="btn btn-ghost btn-primary">📞 Call Us Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <div class="logo-mark">JF</div>
+          <span class="logo-text"><span>Jagdamba</span> Foundation</span>
+        </div>
+        <p class="footer-desc">India's most trusted admissions consultancy since 2020. Helping students find their path to the India's finest universities for over five decades.</p>
+        <div class="social-links">
+           <a href=""><div class="social-link">in</div></a>
+           <a href=""><div class="social-link">tw</div></a>
+           <a href="https://www.facebook.com/share/1B4ruV2QaG/" target="_top"><div class="social-link">fb</div></a>
+           <a href="https://www.instagram.com/maajagdambafoundation?igsh=ZHRuOWY3emlxeDl3"><div class="social-link">ig</div></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Our Services</a></li>
+          <li><a href="#testimonials">Success Stories</a></li>
+          <li><a href="#resources">Resources</a></li>
+          <li><a href="#contact">Book Appointment</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#">Boarding School</a></li>
+          <li><a href="#">Undergraduate</a></li>
+          <li><a href="#">MBA Admissions</a></li>
+          <li><a href="#">Postgraduate</a></li>
+          <li><a href="#">Test Preparation</a></li>
+          <li><a href="#">Scholarship Guidance</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <div class="contact-item">
+          <span class="icon">📍</span>
+          <span>Lakhisarai Barhiya ,<br>Bihar – 811302</span>
+        </div>
+        <div class="contact-item">
+          <span class="icon">📞</span>
+          <span>+91 8252104766</span>
+        </div>
+        <div class="contact-item">
+          <span class="icon">✉️</span>
+          <span>info@theredpen.in</span>
+        </div>
+        <div class="contact-item">
+          <span class="icon">🕐</span>
+          <span>Mon–Sat: 9:00 AM – 6:00 PM</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2025 Jagdamba Foundation. All rights reserved.</span>
+      <span>Privacy Policy · Terms of Service · Sitemap</span>
+    </div>
+  </div>
+</footer>
+
+<div class="college-modal" id="collegeModal" aria-hidden="true">
+  <div class="college-backdrop" data-close-colleges></div>
+  <div class="college-dialog" role="dialog" aria-modal="true" aria-labelledby="collegeModalTitle">
+    <button class="college-close" type="button" aria-label="Close college list" data-close-colleges>&times;</button>
+    <span class="section-eyebrow">Recommended Colleges</span>
+    <h2 id="collegeModalTitle">Colleges We Help With</h2>
+    <p id="collegeModalText">Explore institutions aligned with this admissions path.</p>
+    <div class="college-list" id="collegeList"></div>
+  </div>
+</div>
+
+<!-- ─── ADMIN PANEL ─── -->
+<div class="admin-panel" id="adminPanel" aria-hidden="true">
+  <div class="admin-backdrop"></div>
+  <div class="admin-container" role="dialog" aria-modal="true">
+    <!-- Login screen -->
+    <div class="admin-login" id="adminLogin">
+      <button class="admin-close" aria-label="Close admin" onclick="closeAdmin()">&times;</button>
+      <div class="admin-login-inner">
+        <div class="admin-icon">🔐</div>
+        <h2>Admin Panel</h2>
+        <p>Enter your password to access the admin panel</p>
+        <form id="adminAuthForm" onsubmit="handleAdminAuth(event)">
+          <input type="password" id="adminPassword" placeholder="Enter password" autocomplete="off" required autofocus>
+          <button type="submit" class="btn btn-primary form-full">Unlock Admin Panel</button>
+          <div class="admin-error" id="adminError"></div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Admin dashboard (hidden until authenticated) -->
+    <div class="admin-dashboard" id="adminDashboard" style="display: none;">
+      <div class="admin-header">
+        <h2>📊 Admin Dashboard</h2>
+        <div class="admin-top-right">
+          <span class="admin-count" id="adminCount"></span>
+          <button class="admin-logout" onclick="closeAdmin()">Logout</button>
+        </div>
+      </div>
+      
+      <div class="admin-filters">
+        <button class="admin-filter-btn active" onclick="filterBookings('all', this)">All</button>
+        <button class="admin-filter-btn" onclick="filterBookings('pending', this)">Pending</button>
+        <button class="admin-filter-btn" onclick="filterBookings('confirmed', this)">Confirmed</button>
+        <button class="admin-filter-btn" onclick="filterBookings('done', this)">Completed</button>
+        <button class="admin-filter-btn" onclick="filterBookings('cancelled', this)">Cancelled</button>
+      </div>
+      
+      <div class="admin-body" id="adminBody"></div>
+    </div>
+  </div>
+</div>
+
+<div class="consultation-modal" id="consultationModal" aria-hidden="true">
+  <div class="consultation-backdrop" data-close-consultation></div>
+  <div class="consultation-dialog" role="dialog" aria-modal="true" aria-labelledby="consultationTitle">
+    <button class="consultation-close" type="button" aria-label="Close consultation form" data-close-consultation>&times;</button>
+    <span class="section-eyebrow">Free Consultation</span>
+    <h2 id="consultationTitle">Book Your Free Consultation</h2>
+    <p>Share a few details and our admissions advisor will contact you to schedule your 30-minute session.</p>
+    <form class="consultation-form" id="consultationForm">
+      <label>
+        Full Name
+        <input type="text" name="name" placeholder="Enter your name" required>
+      </label>
+      <label>
+        Email Address
+        <input type="email" name="email" placeholder="you@example.com" required>
+      </label>
+      <label>
+        Phone Number
+        <input type="tel" name="phone" placeholder="+91 98765 43210" required>
+      </label>
+      <label>
+        Interested Service
+        <select name="service" required>
+          <option value="">Select a service</option>
+          <option>Boarding School</option>
+          <option>Undergraduate Admissions</option>
+          <option>MBA Admissions</option>
+          <option>Postgraduate Admissions</option>
+          <option>Scholarship Guidance</option>
+        </select>
+      </label>
+      <label class="form-full">
+        Message
+        <textarea name="message" rows="4" placeholder="Tell us about your goals"></textarea>
+      </label>
+      <button type="submit" class="btn btn-primary form-full">Submit Request</button>
+      <div class="consultation-success form-full" id="consultationSuccess">Thank you. We received your request and will contact you soon.</div>
+    </form>
+  </div>
+</div>
+<script src="script.js?v=20260428-1"></script>
+<script>
+  
+</script>
+</body>
+</html>
